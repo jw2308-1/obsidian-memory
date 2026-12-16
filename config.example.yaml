@@ -1,0 +1,17 @@
+# For reference only; install.sh merges these entries into the existing config.
+plugins:
+  enabled:
+    - obsidian_memory
+obsidian_memory:
+  enabled: true
+  vault: ~/Documents/ObsidianVault
+  cli: true
+  telegram_owner_id: ''  # optional: exact Telegram owner ID, DM only
+  capture: true
+  refresh_seconds: 5
+  max_context_bytes: 850
+  # Candidate queue: stores summaries only, never verbatim text
+  pending_max_chars: 140    # max characters per summary
+  pending_ttl_hours: 72     # how long a summary stays in the queue
+  pending_keep: 8           # max entries surfaced per turn (newest first)
+  debug: false
