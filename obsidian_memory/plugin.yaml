@@ -1,0 +1,4 @@
+name: obsidian_memory
+version: 0.1.0
+kind: standalone
+description: Local Markdown long-term memory with automatic Hermes lifecycle hooks.
